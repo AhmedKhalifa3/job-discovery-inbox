@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository has moved.** job-discovery-inbox is now the `job-discovery-inbox/` folder of [autonomous-career-suite](https://github.com/AhmedKhalifa3/autonomous-career-suite/tree/main/job-discovery-inbox), with its full history. This repository is archived and read-only; please open issues and pull requests there.
+
 # 🕵️ Job Scout: Autonomous Job Discovery & Ingestion Engine
 
 > An autonomous, open-source job discovery engine that continuously hunts for newly posted roles across modern ATS platforms (Greenhouse, Lever, Ashby, Personio, Workday) and developer job APIs, scores them against your custom profile, and syncs them directly into your Notion workspace.
